@@ -5,7 +5,7 @@ Projet React Native — Expo
 ## Installation
 ```bash
 npm install
-npx expo start
+npx expo start ou npm start
 ```
 
 ## Jeux inclus
