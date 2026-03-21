@@ -5,7 +5,7 @@ import { TabBar } from "../TabBar";
 import Farintany    from "components/farintany";
 import Association  from "components/association";
 import FanoronaGame from "components/FanoronaGame";
-import HomeScreen   from "components/HomeScreen";
+import HomeScreen   from "components/HomeScreen"; 
 
 // ── Type partagé (doit être identique dans TabBar.tsx) ────────────────────────
 export type TabKey =

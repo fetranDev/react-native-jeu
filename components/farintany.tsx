@@ -11,7 +11,7 @@ import Svg, { Path, Line, Circle } from "react-native-svg";
 const EMPTY = 0, P1 = 1, P2 = 2;
 const CELL = 38, SIZE = 12, MAX_D = 28;
 const D8 = [[1,0],[-1,0],[0,1],[0,-1],[1,1],[1,-1],[-1,1],[-1,-1]];
-const C_BG = "#0d0d0e", C_HDR = "#0f172a", C_GRID = "#1e293b";
+const C_BG = "#040469", C_HDR = "#0f172a", C_GRID = "#1e3963";
 const C_P1 = "#38bdf8", C_P2 = "#fb7185";
 const F_P1 = "rgba(56,189,248,0.18)", F_P2 = "rgba(251,113,129,0.18)";
 const BPX = SIZE * CELL;

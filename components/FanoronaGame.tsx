@@ -325,8 +325,8 @@ export default function FanoronaGame() {
       <Text style={s.mT}>FANORONA</Text>
       <Text style={s.mS}>Fanorona-Tsivy  —  Plateau 9×5</Text>
       <Text style={s.mD}>Capturez toutes les pièces adverses{'\n'}par approche ou par retrait.{'\n'}La capture est obligatoire.</Text>
-      <TouchableOpacity style={[s.mBtn,{backgroundColor:'#e67e22'}]} onPress={()=>startGame('LOCAL')}><Text style={s.mBtnT}>DEUX JOUEURS</Text></TouchableOpacity>
-      <TouchableOpacity style={[s.mBtn,{backgroundColor:'#27ae60'}]} onPress={()=>startGame('AI')}><Text style={s.mBtnT}>CONTRE L'IA</Text></TouchableOpacity>
+      <TouchableOpacity style={[s.mBtn,{backgroundColor:'#0bbe0b'}]} onPress={()=>startGame('LOCAL')}><Text style={s.mBtnT}>DEUX JOUEURS</Text></TouchableOpacity>
+      <TouchableOpacity style={[s.mBtn,{backgroundColor:'#63053f'}]} onPress={()=>startGame('AI')}><Text style={s.mBtnT}>CONTRE L'IA</Text></TouchableOpacity>
     </View>
   );
 
@@ -428,7 +428,7 @@ export default function FanoronaGame() {
 
 // ── Styles ────────────────────────────────────────────────────────────────────
 const s = StyleSheet.create({
-  menu:  {flex:1,backgroundColor:'#2c3e50',justifyContent:'center',alignItems:'center',padding:24},
+  menu:  {flex:1,backgroundColor:'#33076d',justifyContent:'center',alignItems:'center',padding:24},
   mT:    {color:'#f1c40f',fontWeight:'bold',fontSize:42,letterSpacing:4,marginBottom:4},
   mS:    {color:'#bdc3c7',fontSize:13,marginBottom:10},
   mD:    {color:'#95a5a6',fontSize:13,textAlign:'center',lineHeight:21,maxWidth:280,marginBottom:40},
